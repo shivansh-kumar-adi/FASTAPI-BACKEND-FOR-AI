@@ -1,7 +1,5 @@
 # ⚡ FastAPI & Backend Engineering for AI (2-Week Sprint)
 
-[⬅️ Return to Main Directory](../README.md)
-
 [![GitHub](https://img.shields.io/badge/GitHub-shivansh--kumar--adi-181717?style=for-the-badge&logo=github)](https://github.com/shivansh-kumar-adi)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Shivansh%20Kumar-0A66C2?style=for-the-badge&logo=linkedin)](http://linkedin.com/in/shivansh-kumar-adi/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-portfolio.shivanshonline.in-orange?style=for-the-badge)](https://portfolio.shivanshonline.in/)
